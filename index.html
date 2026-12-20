@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>A Little Christmas Letter (Green)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <div class="lights" id="lights" aria-hidden="true"></div>
+
+    <div class="ornament o1" aria-hidden="true"></div>
+    <div class="ornament o2" aria-hidden="true"></div>
+    <div class="ornament o3" aria-hidden="true"></div>
+
+    <svg class="holly left" viewBox="0 0 160 120" aria-hidden="true">
+      <g fill="#2f6b3f">
+        <path d="M10 100C30 60 60 50 90 60C70 80 45 95 10 100Z" />
+        <path d="M30 118C40 85 70 70 110 78C90 100 65 112 30 118Z" />
+        <path d="M5 70C30 45 55 40 80 48C60 62 35 68 5 70Z" />
+      </g>
+      <g fill="#c8102e">
+        <circle cx="88" cy="70" r="9" />
+        <circle cx="104" cy="82" r="9" />
+        <circle cx="82" cy="88" r="9" />
+      </g>
+      <g fill="#fff" opacity=".6">
+        <circle cx="85" cy="66" r="2.5" />
+        <circle cx="101" cy="78" r="2.5" />
+        <circle cx="79" cy="84" r="2.5" />
+      </g>
+    </svg>
+    <svg class="holly right" viewBox="0 0 160 120" aria-hidden="true">
+      <g fill="#2f6b3f">
+        <path d="M10 100C30 60 60 50 90 60C70 80 45 95 10 100Z" />
+        <path d="M30 118C40 85 70 70 110 78C90 100 65 112 30 118Z" />
+        <path d="M5 70C30 45 55 40 80 48C60 62 35 68 5 70Z" />
+      </g>
+      <g fill="#c8102e">
+        <circle cx="88" cy="70" r="9" />
+        <circle cx="104" cy="82" r="9" />
+        <circle cx="82" cy="88" r="9" />
+      </g>
+      <g fill="#fff" opacity=".6">
+        <circle cx="85" cy="66" r="2.5" />
+        <circle cx="101" cy="78" r="2.5" />
+        <circle cx="79" cy="84" r="2.5" />
+      </g>
+    </svg>
+
+    <main class="stage">
+      <p class="hint" id="hint">Tap the envelope to open it</p>
+
+      <button
+        class="envelope"
+        id="envelope"
+        aria-expanded="false"
+        aria-label="Open the letter"
+      >
+        <span class="back"></span>
+
+        <span class="letter" id="letter">
+          <span class="paper">
+            <span class="to">Dear Jazmine,</span>
+            <span class="message">
+              Merry Christmas! Thank you for being my friend, even though we
+              fought most of the time. I don't even know why, though. HEHE! But
+              being with you was really fun. I really loved teasing you, and I'm
+              sorry about that. Hehe. I still remember how you made me tell you
+              the whole story of VisionQuest. It was fun having someone to talk
+              to. You were my first new friend this year, and you were someone I
+              genuinely loved talking to. During the caroling at your school,
+              while supporting both of my friends, I can honestly say that it
+              was one of my best days this year, even though you kept punching
+              my left arm. I actually ended up in the hospital after that
+              because the pain was unbearable due to a popped vein. But things
+              are good now, so don't worry about it. HAHAHA! We don't talk much
+              anymore, but that's alright. I heard people say that you have a
+              boyfriend now, and I respect your space. Ah, my Marvel friend, I
+              miss ya! I hope your Christmas will be filled with happiness,
+              blessings, and wonderful memories. Merry Christmas once again! ❤️
+            </span>
+            <span class="from">With love,<br /><b>By Lian</b></span>
+          </span>
+        </span>
+
+        <span class="pocket left"></span>
+        <span class="pocket right"></span>
+        <span class="pocket bottom"></span>
+        <span class="flap"></span>
+        <span class="seal" aria-hidden="true">✦</span>
+      </button>
+
+      <p class="again" id="again">Tap the envelope to close it</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
